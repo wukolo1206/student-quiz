@@ -40,8 +40,8 @@ input[type=number]{width:80px;padding:8px 10px;border:1px solid #cdd;border-radi
 .hint{font-size:11px;color:#aaa;margin-top:4px}
 .progress-bar{background:#edf0f5;border-radius:10px;height:8px;margin-bottom:8px}
 .progress-fill{background:#1a4f7a;border-radius:10px;height:8px;transition:width .3s}
-.progress-text{font-size:12px;color:#888;text-align:right;margin-bottom:14px}
-.ind-badge{display:inline-block;background:#edf5ff;color:#1a4f7a;font-size:11px;padding:3px 10px;border-radius:10px;margin-bottom:10px;font-family:monospace}
+.progress-text{font-size:15px;color:#666;text-align:right;margin-bottom:14px}
+.ind-badge{display:inline-block;background:#edf5ff;color:#1a4f7a;font-size:14px;padding:3px 10px;border-radius:10px;margin-bottom:10px;font-family:monospace}
 .img-wrap{text-align:center;margin-bottom:18px;min-height:100px;display:flex;align-items:center;justify-content:center}
 .img-wrap img{max-width:100%;border-radius:8px;box-shadow:0 2px 8px rgba(0,0,0,.1)}
 .img-err{color:#c00;font-size:14px;padding:20px;display:none}
@@ -49,6 +49,39 @@ input[type=number]{width:80px;padding:8px 10px;border:1px solid #cdd;border-radi
 .ans-btn{padding:14px 10px;border:2px solid #cdd;border-radius:10px;background:white;font-size:15px;font-weight:bold;cursor:pointer;text-align:center;transition:all .15s;font-family:inherit}
 .ans-btn:hover{border-color:#1a4f7a;background:#f0f7ff}
 .ans-btn.sel{border-color:#1a4f7a;background:#1a4f7a;color:white}
+/* 文字題 */
+.xt{font-size:21px;line-height:1.75;color:#222;overflow-wrap:anywhere;text-align:left}
+.xt p{margin-bottom:4px}
+.xt strong{text-decoration:underline;text-underline-offset:5px}
+.xt-fig{display:block;max-width:100%;height:auto;margin:8px auto}
+.xt-mix{display:inline-flex;align-items:center;vertical-align:middle;gap:3px;margin:0 3px;white-space:nowrap}
+.xt-fr{display:inline-flex;flex-direction:column;text-align:center;font-size:.86em;line-height:1.25}
+.xt-fr span{padding:0 4px}
+.xt-fr span+span{border-top:2px solid currentColor}
+.xt-ov{text-decoration:overline;text-decoration-thickness:2px}
+.xt-bx{display:inline-block;min-width:1.9em;padding:0 .3em;margin:2px;border:2px solid currentColor;border-radius:5px;font-size:.78em;line-height:1.6;text-align:center;vertical-align:middle}
+.xt-bx.rd{border-radius:99px}
+.xt-col{display:inline-flex;flex-direction:column;align-items:flex-end;vertical-align:middle;letter-spacing:.12em;line-height:1.4;font-size:1.2em}
+.xt-col>span:nth-child(2){border-bottom:2px solid currentColor;padding-left:.3em}
+.xt-col i{font-style:normal;margin-right:.5em}
+.xt-paper-btn{border:0;background:none;color:#1a4f7a;font-size:16px;min-height:44px;padding:4px 0;text-decoration:underline;text-underline-offset:4px;cursor:pointer;font-family:inherit}
+.xt-paper img{width:100%;border:1px solid #dde3ea;border-radius:6px;display:block}
+.xt-note{color:#666;font-size:16px;padding:8px 0}
+.q-text{background:white;border-radius:12px;padding:16px 18px 6px;margin-bottom:14px;box-shadow:0 1px 4px rgba(0,0,0,.08)}
+.ans-grid.xt-n1{grid-template-columns:1fr}
+.ans-grid.xt-n4{grid-template-columns:repeat(4,1fr)}
+.ans-btn.xt-opt{display:flex;align-items:center;gap:10px;text-align:left;font-size:20px;font-weight:normal;line-height:1.5;min-height:60px;padding:8px 14px;overflow-wrap:anywhere}
+.xt-n4 .xt-opt{justify-content:center}
+.xt-opt b,.xt-ops b{flex:none}
+.xt-ops{list-style:none;font-size:18px;margin-top:4px}
+.xt-ops li{display:flex;align-items:center;gap:10px;padding:5px 10px;border-radius:8px;margin-bottom:4px}
+.xt-ops .yes{background:#e7f7ef}
+.xt-ops .no{background:#fdecec}
+.xt-ops em{font-style:normal;font-size:15px;font-weight:bold;margin-left:auto;flex:none}
+.xt-ops .yes em{color:#14724c}
+.xt-ops .no em{color:#b91c1c}
+.wrong-text{padding:10px 12px}
+.wrong-text .xt{font-size:18px}
 .card{background:white;border-radius:12px;padding:16px 20px;margin-bottom:14px;box-shadow:0 1px 4px rgba(0,0,0,.08)}
 .badge{display:inline-block;padding:4px 12px;border-radius:20px;font-size:13px;font-weight:bold;margin-bottom:8px}
 .badge-ok{background:#d5f5e3;color:#196f3d}
@@ -57,7 +90,7 @@ input[type=number]{width:80px;padding:8px 10px;border:1px solid #cdd;border-radi
 .big-score{font-size:32px;font-weight:bold;color:#1a4f7a}
 .wrong-list{margin-top:12px}
 .wrong-item{border:1px solid #fad7d7;border-radius:8px;overflow:hidden;margin-bottom:10px}
-.wrong-hdr{background:#fdf2f2;padding:8px 12px;font-size:12px;color:#c00}
+.wrong-hdr{background:#fdf2f2;padding:8px 12px;font-size:15px;color:#c00}
 .wrong-img img{max-width:100%;display:block}
 .wrong-ans{padding:8px 12px;font-size:12px;color:#555;background:#fffafa}
 .parents-note{font-size:12px;color:#888;margin-top:8px;padding:8px 10px;background:#f0f7ff;border-radius:6px;border-left:3px solid #1a4f7a}
@@ -171,7 +204,8 @@ input[type=number]{width:80px;padding:8px 10px;border:1px solid #cdd;border-radi
   <div class="progress-bar"><div class="progress-fill" id="prog-fill"></div></div>
   <div class="progress-text" id="prog-txt"></div>
   <div class="ind-badge" id="quiz-badge"></div>
-  <div class="img-wrap">
+  <div class="q-text" id="q-text" style="display:none"></div>
+  <div class="img-wrap" id="img-wrap">
     <img id="q-img" src="" alt="題目" onerror="imgError()">
     <div class="img-err" id="img-err">⚠️ 圖片無法載入，請檢查網路連線</div>
   </div>
@@ -221,14 +255,18 @@ input[type=number]{width:80px;padding:8px 10px;border:1px solid #cdd;border-radi
 
 </div>
 
+<script src="text_question.js"></script>
 <script src="map_hierarchy_logic.js" onerror="window.__mapLogicFailed=true"></script>
 <script>
 var S={data:null,cfg:{inds:[],count:0,order:'random',to:'',name:'',sid:'',sheet:''},qs:[],idx:0,ans:{},locked:false,gradeFilter:0,mapGradeFilter:0,mapFocusId:''};
 var GAS_URL='https:/'+ '/script.google.com/macros/s/AKfycby1XbfGkfnOy-mXHreGsRy9kmQ-gHX4ptsmNK0rR0ts-f-I9Hbb2bgvJGI6d8Qo9WdD/exec';
 window.onload=function(){
-  fetch('./quiz_data.json?t='+Date.now())
-    .then(function(r){if(!r.ok)throw new Error('HTTP '+r.status);return r.json();})
-    .then(function(d){
+  Promise.all([
+    fetch('./quiz_data.json?t='+Date.now()).then(function(r){if(!r.ok)throw new Error('HTTP '+r.status);return r.json();}),
+    window.XT?XT.load():null   // 題目文字；載不到就照舊用圖片出題
+  ])
+    .then(function(both){
+      var d=both[0];
       S.data=d;
       var p=new URLSearchParams(location.search);
       var pName=decodeURIComponent(p.get('name')||'');
@@ -354,24 +392,39 @@ function renderQ(){
   document.getElementById('prog-fill').style.width=Math.round(S.idx/total*100)+'%';
   document.getElementById('prog-txt').textContent='第 '+(S.idx+1)+' / '+total+' 題';
   document.getElementById('quiz-badge').textContent=q.id+'　'+q.name;
-  var img=document.getElementById('q-img');
-  document.getElementById('img-err').style.display='none';
-  img.style.display='block';
-  img.src=q.imageUrl;
-  document.querySelectorAll('.ans-btn').forEach(function(b,i){
-    b.className='ans-btn';
-    b.textContent=['①','②','③','④'][i]+' 選項 '+(i+1);
-  });
+  var x=textOf(q),tx=document.getElementById('q-text'),grid=document.getElementById('ans-grid');
+  tx.style.display=x?'':'none';
+  tx.innerHTML=x?XT.stem(q,x):'';
+  document.getElementById('img-wrap').style.display=x?'none':'';
+  grid.className='ans-grid'+(x?' '+XT.layout(x):'');
+  var html='';
+  for(var k=0;k<(x?x.o.length:4);k++){
+    html+='<button class="ans-btn'+(x?' xt-opt':'')+'" onclick="pick('+(k+1)+')">'+(x?XT.label(x,k):['①','②','③','④'][k]+' 選項 '+(k+1))+'</button>';
+  }
+  grid.innerHTML=html;
+  if(!x){
+    var img=document.getElementById('q-img');
+    document.getElementById('img-err').style.display='none';
+    img.style.display='block';
+    img.src=q.imageUrl;
+  }
+  var nx=S.qs[S.idx+1],nt=nx&&textOf(nx);   // 先載下一題的圖
+  if(nt&&nt.s.indexOf('[圖]')>=0)new Image().src=XT.src(nx,'f');
+  window.scrollTo(0,0);
 }
+function textOf(q){return window.XT?XT.get(q):null;}
 function imgError(){
   document.getElementById('q-img').style.display='none';
   document.getElementById('img-err').style.display='block';
 }
 function pick(ans){
+  if(S.busy)return;   // 換題前連點兩下，不可跳過一題
+  S.busy=true;
   var q=S.qs[S.idx],key=q.id+'_'+q.year+'_'+q.no;
   S.ans[key]=ans;
-  document.querySelectorAll('.ans-btn').forEach(function(b,i){b.className='ans-btn'+(i+1===ans?' sel':'');});
+  document.querySelectorAll('.ans-btn').forEach(function(b,i){b.classList.toggle('sel',i+1===ans);});
   setTimeout(function(){
+    S.busy=false;
     S.idx++;
     if(S.idx<S.qs.length){renderQ();}
     else{showView('result');renderResult();}
@@ -444,11 +497,13 @@ function renderResult(){
     if(r.wrongs.length>0){
       html+='<div class="wrong-list"><div style="font-size:12px;color:#888;margin-bottom:6px">答錯的題目：</div>';
       r.wrongs.forEach(function(w){
+        var x=textOf(w.q);
         html+='<div class="wrong-item">'
           +'<div class="wrong-hdr">❌ '+w.q.year+'　第 '+w.q.no+' 題</div>'
-          +'<div class="wrong-img"><img src="'+w.q.imageUrl+'" onerror="this.parentNode.style.display=\'none\'"></div>'
+          +(x?'<div class="wrong-text">'+XT.stem(w.q,x)+XT.review(x,w.stu,w.ok)+'</div></div>'
+          :'<div class="wrong-img"><img src="'+w.q.imageUrl+'" onerror="this.parentNode.style.display=\'none\'"></div>'
           +'<div class="wrong-ans">你選 <strong>選項 '+(w.stu||'（未作答）')+'</strong>　正確答案 <strong>選項 '+w.ok+'</strong></div>'
-          +'</div>';
+          +'</div>');
       });
       html+='</div>';
     }
